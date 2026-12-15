@@ -1,0 +1,12 @@
+{
+  "title": "rcvda-apprenticeships — Tees Valley apprenticeships dashboard (WordPress plugin)",
+  "description": "A WordPress plugin rendering RCVDA's current-system Tees Valley apprenticeships dashboard via the [rcvda_apprenticeships] shortcode, reading the open dataset rcvda/tees-valley-apprenticeships. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    { "name": "Neal, Peter", "orcid": "0009-0005-8101-5785", "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)" }
+  ],
+  "keywords": ["apprenticeships","Tees Valley","dashboard","wordpress"],
+  "communities": [ { "identifier": "rcvda" } ]
+}

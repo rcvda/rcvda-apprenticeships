@@ -1,0 +1,40 @@
+=== RCVDA Apprenticeships ===
+Contributors: RCVDA
+Requires at least: 6.0
+Tested up to: 6.6
+Stable tag: 0.1.0
+License: MIT
+
+A living dashboard of the current apprenticeship picture across the five Tees Valley authorities.
+
+== Description ==
+Renders the current Tees Valley apprenticeship picture (2020/21 onward) via the [rcvda_apprenticeships]
+shortcode: KPI tiles and hand-built SVG panels — starts, achievements and participation by borough;
+the starts trend; starts per 1,000 residents; level, age and sex composition; an ethnicity and
+sector-subject-area snapshot; a GSS-keyed per-head choropleth; and England / North East context
+(achievement rate, levy split, provider type and vacancies). Tees Valley is shown by default.
+
+Data is read live from the public open-data repo rcvda/tees-valley-apprenticeships over the jsDelivr
+CDN, with a bundled copy inside the plugin as an automatic fallback. New DfE releases are folded into
+that repo, so the dashboard stays current with no change to the site.
+
+Borough identity colours come from rcvda-core's shared Tees Valley colour tokens (so the scale is
+consistent estate-wide and tracks dark mode); non-identity series use the UK Government Analysis
+Function accessible palette, and the choropleth uses a single-hue Analysis-Function grey sequential on
+a fixed light map plate. No external JavaScript libraries.
+
+== Shortcode ==
+[rcvda_apprenticeships]                    — the current-system dashboard, live (2020/21 onward)
+[rcvda_apprenticeships since="2019/20"]    — change the earliest year shown
+[rcvda_apprenticeships source="bundled"]   — self-contained from the bundled copy
+[rcvda_apprenticeships ref="v0.2.0"]       — pin live data to a specific git ref
+[rcvda_apprenticeships title="none"]       — suppress the masthead heading
+
+== Changelog ==
+
+= 0.1.0 =
+Initial release. KPI tiles; starts by borough; starts over time; starts per 1,000 residents; level, age
+and sex composition; ethnicity and sector-subject-area snapshots; a GSS-keyed per-head choropleth; and
+England / North East context (achievement rate, levy split, provider type, vacancies). Read live from
+rcvda/tees-valley-apprenticeships with a bundled fallback. Borough identity colours from rcvda-core
+tokens; Analysis-Function palette for non-identity series. Tees Valley shown by default.

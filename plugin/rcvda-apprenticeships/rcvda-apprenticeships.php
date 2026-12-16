@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       RCVDA Apprenticeships
  * Description:       Living dashboard of the current apprenticeship picture across the five Tees Valley authorities (2020/21 onward), via the [rcvda_apprenticeships] shortcode. KPI tiles and hand-built SVG panels — starts, achievements and participation by level, age and sex; per-head rates; ethnicity and sector subject area; a GSS-keyed choropleth; and England/North East context (levy split, provider type, achievement rate, vacancies) — read live from the public open-data repo over the jsDelivr CDN, with automatic fallback to a bundled copy. Data lives in rcvda/tees-valley-apprenticeships.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Author:            RCVDA
  * License:           MIT
  * Text Domain:       rcvda-apprenticeships
@@ -13,7 +13,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'RCVDA_AP_VER', '0.1.0' );
+define( 'RCVDA_AP_VER', '0.1.1' );
 define( 'RCVDA_AP_URL', plugin_dir_url( __FILE__ ) );
 define( 'RCVDA_AP_DIR', plugin_dir_path( __FILE__ ) );
 

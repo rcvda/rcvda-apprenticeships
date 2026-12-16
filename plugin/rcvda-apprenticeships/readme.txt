@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: MIT
 
 A living dashboard of the current apprenticeship picture across the five Tees Valley authorities.
@@ -31,6 +31,9 @@ a fixed light map plate. No external JavaScript libraries.
 [rcvda_apprenticeships title="none"]       — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.1 =
+Choropleth projection fix: apply the cosine-of-latitude correction so the Tees Valley map is drawn in correct proportions (it was stretched east-west).
 
 = 0.1.0 =
 Initial release. KPI tiles; starts by borough; starts over time; starts per 1,000 residents; level, age

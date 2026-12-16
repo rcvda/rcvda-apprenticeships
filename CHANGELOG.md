@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships
 
+## 0.1.1
+Choropleth projection fix: apply the cosine-of-latitude correction so the Tees Valley map is drawn in correct proportions (it was stretched east-west).
+
 ## 0.1.0
 Initial release — the current-system Tees Valley apprenticeships dashboard (2020/21 onward).
 

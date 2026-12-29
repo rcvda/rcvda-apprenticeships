@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships
 
+## 0.1.2
+Levy vs non-levy starts and the provider-type panel now compare England with the North East as percentages, with the underlying counts in the rollover. The four smallest provider types are combined in the chart and listed in the rollover. North East series use the DESIGN.md rust (#B7410E) in place of grey.
+
 ## 0.1.1
 Choropleth projection fix: apply the cosine-of-latitude correction so the Tees Valley map is drawn in correct proportions (it was stretched east-west).
 

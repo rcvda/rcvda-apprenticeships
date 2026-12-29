@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.3
+Stable tag: 0.1.4
 License: MIT
 
 A living dashboard of the current apprenticeship picture across the five Tees Valley authorities.
@@ -31,6 +31,9 @@ a fixed light map plate. No external JavaScript libraries.
 [rcvda_apprenticeships title="none"]       — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.4 =
+* New panel: live apprenticeship adverts per 100,000 working-age residents for each borough, Tees Valley, the North East and England, with the counts in the rollover. Counts refresh weekly from the DfE Display Advert API through the shared data repo.
 
 = 0.1.3 =
 Starts by sex now lists female first and uses dark blue and turquoise in place of dark blue and dark pink. Ethnic group labels follow the GOV.UK style, from the shared data feed.

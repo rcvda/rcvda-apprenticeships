@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships
 
+## 0.1.4
+New panel: live apprenticeship adverts per 100,000 working-age residents for each borough, Tees Valley, the North East and England, with the counts in the rollover. Counts refresh weekly from the DfE Display Advert API through the shared data repo.
+
 ## 0.1.3
 Starts by sex now lists female first and uses dark blue and turquoise in place of dark blue and dark pink. Ethnic group labels follow the GOV.UK style, from the shared data feed.
 

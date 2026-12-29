@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships
 
+## 0.1.3
+Starts by sex now lists female first and uses dark blue and turquoise in place of dark blue and dark pink. Ethnic group labels follow the GOV.UK style, from the shared data feed.
+
 ## 0.1.2
 Levy vs non-levy starts and the provider-type panel now compare England with the North East as percentages, with the underlying counts in the rollover. The four smallest provider types are combined in the chart and listed in the rollover. North East series use the DESIGN.md rust (#B7410E) in place of grey.
 

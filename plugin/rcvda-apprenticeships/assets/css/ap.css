@@ -120,3 +120,9 @@ html[data-theme="dark"] .aptip{background:#e8eef6;color:#0a1322;border-color:rgb
 .rcvda-ap .hbar-t{background:var(--n-bg);border-radius:4px;height:14px;overflow:hidden}
 .rcvda-ap .hbar-f{display:block;height:100%;border-radius:4px}
 .rcvda-ap .hbar-v{text-align:right;color:var(--n-muted);font-variant-numeric:tabular-nums}
+@supports (grid-template-rows:subgrid){
+.rcvda-ap .grid{row-gap:0;margin-bottom:-14px}
+.rcvda-ap .grid>.panel:not(.wide){display:grid;grid-row:span 5;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);margin-bottom:14px}
+.rcvda-ap .grid>.panel:not(.wide) .chart-host{margin-top:0}
+.rcvda-ap .grid>.panel:not(.wide)>.src{grid-row:5}
+}

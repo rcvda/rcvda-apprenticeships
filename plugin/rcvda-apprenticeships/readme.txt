@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.6
+Stable tag: 0.1.7
 License: MIT
 
 A living dashboard of the current apprenticeship picture across the five Tees Valley authorities.
@@ -31,6 +31,9 @@ a fixed light map plate. No external JavaScript libraries.
 [rcvda_apprenticeships title="none"]       — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.7 =
+On phones the boroughs panel now scrolls away with the page instead of staying fixed over the charts. Tablets and computers are unchanged.
 
 = 0.1.6 =
 * Apprenticeship vacancies (England) corrected: every year was shown at double its true value, because the yearly total was added to the 12 months. 2025/26 is left out until the year is complete.
